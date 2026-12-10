@@ -6,6 +6,26 @@ export const profile={
 };
 export const projects=[
   {
+    "id": "cloudops-ai",
+    "title": "CloudOps AI",
+    "type": "CLOUD / DEVOPS",
+    "number": "14",
+    "category": "for-fun",
+    "context": "Personal project · Cloud infrastructure",
+    "fullTitle": "A local Kubernetes lab",
+    "summary": "Investigate slow requests, CPU spikes and pod restarts in Kubernetes.",
+    "tags": ["Kubernetes", "Prometheus", "Grafana", "Ollama"],
+    "repo": "https://github.com/LassadBoubarma/cloudops-ai",
+    "description": "What happens when traffic spikes? I use k6 to send requests to a FastAPI service and track how response times change as Kubernetes scales from two to five pods.",
+    "contribution": "I built a Grafana dashboard to compare latency, throughput and CPU usage. I also wrote a Python CLI that sends Prometheus metrics to a local Ollama model for troubleshooting suggestions.",
+    "flow": ["Generate traffic", "Inspect metrics", "Review suggestions"],
+    "features": [
+      ["Simulate demand", "k6 sends requests through a Kubernetes Service to FastAPI pods."],
+      ["Track performance", "Grafana plots p95 latency alongside CPU usage and pod restarts."],
+      ["Check the diagnosis", "Ollama suggests possible causes that I can verify against logs before making changes."]
+    ]
+  },
+  {
     "id": "document-intelligence",
     "number": "01",
     "category": "software",

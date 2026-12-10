@@ -5,6 +5,12 @@
  function setup(){
   const button=document.querySelector('.menu-toggle'),nav=document.querySelector('#primary-navigation');
   button?.addEventListener('click',()=>{const open=button.getAttribute('aria-expanded')!=='true';button.setAttribute('aria-expanded',String(open));nav.classList.toggle('is-open',open);});
+  nav?.addEventListener('click', event => {
+    if (event.target.closest('a')) {
+      button.setAttribute('aria-expanded', 'false');
+      nav.classList.remove('is-open');
+    }
+  });
   document.querySelectorAll('.copy-email').forEach(button=>button.addEventListener('click',async()=>{const status=document.querySelector('.email-toast');try{await navigator.clipboard.writeText(button.dataset.email);status.textContent='Email address copied';status.classList.add('visible');setTimeout(()=>status.classList.remove('visible'),3000);}catch{status.textContent=button.dataset.email;status.classList.add('visible');}}));
   document.querySelectorAll('[data-project-category]').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('[data-project-category]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));document.querySelectorAll('[data-project-group]').forEach(g=>{g.hidden=g.dataset.projectGroup!==button.dataset.projectCategory;if(!g.hidden)g.querySelectorAll('.reveal-ready').forEach(el=>el.classList.add('is-visible'));});}));
   observer?.disconnect();
