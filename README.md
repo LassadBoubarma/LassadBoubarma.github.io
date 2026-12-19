@@ -1,6 +1,6 @@
 # Lassaad Boubarma Portfolio
 
-Responsive static portfolio inspired by FF7 Rebirth, with original atmospheric artwork. Includes Home, Web, Software & AI, Roblox, About, eight project detail pages and a 404 page.
+Responsive static portfolio, with original atmospheric artwork. Includes Home, Web, Software & AI, About, eight project detail pages and a 404 page.
 
 ## Editing
 
@@ -10,7 +10,7 @@ Pages and links work without JavaScript; scripting enhances transitions, the mob
 
 ## Content notes
 
-RAG, Ooredoo and notebook details were checked against public GitHub source. WorkHive and Unity descriptions come from the CV. Tunisia's stack is unspecified. Roblox descriptions come from the user; Cube Counting is a descriptive label pending official names, links and media. No release status or player numbers are claimed. The CV excludes Roblox as requested. The generated hero is atmospheric artwork, not a project screenshot.
+RAG, Ooredoo and notebook details were checked against public GitHub source. WorkHive and Unity descriptions come from the CV. Tunisia's stack is unspecified. The generated hero is atmospheric artwork, not a project screenshot.
 
 ## Hosting
 
