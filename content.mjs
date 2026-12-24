@@ -397,5 +397,24 @@ export const projects=[
     "category": "university",
     "fullTitle": "The Operator",
     "context": "University · AI Engineering"
+  },
+  {
+    "id": "mariomind",
+    "title": "MarioMind",
+    "number": "15",
+    "category": "university",
+    "type": "REINFORCEMENT LEARNING",
+    "summary": "Can memory and curiosity help an agent learn to play Super Mario Bros.?",
+    "tags": ["PyTorch", "PPO", "Transformers"],
+    "context": "CS495 Deep Learning · Fall 2026",
+    "fullTitle": "Learning to play Super Mario Bros.",
+    "description": "Our team explored how an agent can learn from the screen and the rewards it earns as it plays. We designed a PPO agent that uses recent frames to understand movement and a curiosity bonus to encourage exploration.",
+    "contribution": "I worked with my team on MarioMind. We collected gameplay data, prepared frames for training and set aside unseen levels to test how well the agent could adapt.",
+    "flow": ["Collect gameplay", "Process frames", "Evaluate on new levels"],
+    "features": [
+      ["Vision", "A convolutional network extracts visual features from each frame."],
+      ["Memory", "A transformer uses recent frames to track changes over time."],
+      ["Curiosity", "The agent earns an extra reward when an action has an unexpected outcome."]
+    ]
   }
 ];
